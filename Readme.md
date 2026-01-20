@@ -16,3 +16,6 @@
 
 - index.html : web home
 - welcome.html : web de benvinguda
+- Página de productos con listado de artículos.
+- Página de servicios ofrecidos por la empresa.
+
